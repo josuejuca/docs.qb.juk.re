@@ -21,7 +21,7 @@ const inter = Inter({
 const baseUrl = Settings.metadataBase
 
 export const metadata: Metadata = {
-  title: Settings.title,
+  title: Settings.openGraph.title,
   metadataBase: new URL(baseUrl),
   description: Settings.description,
   keywords: Settings.keywords,

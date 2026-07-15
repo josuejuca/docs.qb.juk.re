@@ -1,19 +1,20 @@
-export const url = 'https://rubix-documents.vercel.app'
+export const url = 'https://docs.qb.juk.re'
 export const siteicon = '/icon.png'
 
 export const gtm = 'GTM-XXXXXXX'
 export const gtmconnected = true
 
-export const sitename = 'Documents'
+export const sitename = 'Docs backoffice'
+export const siteTitle = 'Documentação do Backoffice das certidões - quadraimob'
 export const description =
-  'This comprehensive documentation template, crafted with Next.js and available as open-source, delivers a sleek and responsive design, tailored to meet all your project documentation requirements.'
-export const keywords = ['Next.js', 'documentation', 'Rubix Studios', 'open source', 'SEO']
+  'Documentação do Backoffice das certidões, usado pela quadraimob. Acesse a documentação completa e descubra como utilizar todas as funcionalidades do sistema de forma eficiente e prática.'
+export const keywords = ['juk.re', 'josuejuca.com', 'Documentação', 'Certidões Negativas', 'quadraimob', 'qb', 'Backoffice', 'Sistema de Certidões', 'Documentação Técnica', 'Desenvolvimento de Software', 'Juca', 'Quadraimob']
 export const urlimage = '/images/og-image.png'
-export const imagealt = 'Rubix Studios Documentation'
-export const twitterhandle = '@RubixStudios'
+export const imagealt = 'Backoffice das certidões'
+export const twitterhandle = '@quadraimob'
 
-export const companyname = 'Rubix Studios'
-export const companylink = 'https://rubixstudios.com.au'
+export const companyname = 'quadraimob'
+export const companylink = 'https://quadraimob.com.br'
 
 export const branding = true
 export const rightsidebar = true

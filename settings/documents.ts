@@ -2,98 +2,19 @@ import { type Paths } from '@/lib/pageroutes'
 
 export const Documents: Paths[] = [
   {
-    heading: 'Introduction',
-    title: 'Basic Setup',
-    href: '/basic-setup',
+    heading: 'Backoffice das Certidões',
+    title: 'Introdução',
+    href: '/backoffice',
     items: [
       {
-        title: 'Installation',
-        href: '/installation',
+        title: 'Primeiros passos',
+        href: '/acesso',
       },
       {
-        title: 'Setup',
-        href: '/setup',
-      },
-      {
-        title: 'Changelog',
-        href: '/changelog',
-      },
+        title: 'Serviços e funcionalidades',
+        href: '/servicos',
+      }
     ],
   },
-  {
-    spacer: true,
-  },
-  {
-    title: 'Navigation',
-    href: '/navigation',
-    heading: 'Documents',
-  },
-  {
-    title: 'Structure',
-    href: '/structure',
-    items: [
-      {
-        title: 'Deep',
-        href: '/deep',
-        items: [
-          {
-            title: 'Deeper',
-            href: '/deeper',
-            items: [
-              {
-                title: 'Even deeper',
-                href: '/even-deeper',
-              },
-            ],
-          },
-        ],
-      },
-    ],
-  },
-  {
-    spacer: true,
-  },
-  {
-    title: 'Markdown',
-    href: '/markdown',
-    heading: 'Components',
-    items: [
-      {
-        title: 'Cards',
-        href: '/cards',
-      },
-      {
-        title: 'Diagrams',
-        href: '/diagrams',
-      },
-      {
-        title: 'Filetree',
-        href: '/filetree',
-      },
-      {
-        title: 'Lists',
-        href: '/lists',
-      },
-      {
-        title: 'Maths',
-        href: '/maths',
-      },
-      {
-        title: 'Notes',
-        href: '/notes',
-      },
-      {
-        title: 'Steps',
-        href: '/steps',
-      },
-      {
-        title: 'Table',
-        href: '/table',
-      },
-      {
-        title: 'Tabs',
-        href: '/tabs',
-      },
-    ],
-  },
+  
 ]

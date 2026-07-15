@@ -7,33 +7,34 @@ export function Footer() {
   return (
     <footer className="flex h-16 w-full flex-wrap items-center justify-center gap-4 border-t px-2 py-3 text-sm text-foreground sm:justify-between sm:gap-0 sm:px-4 sm:py-0 lg:px-8">
       <p className="items-center">
-        &copy; {new Date().getFullYear()}{' '}
+        Desenvolvido por {' '}
         <Link
-          aria-label={Settings.name}
+          aria-label="Josué Juca"
           className="font-semibold"
-          href={Settings.link}
-          title={Settings.name}
+          href="https://josuejuca.com/"
+          target="_blank"
+          title="Josué Juca"
         >
-          {Settings.name}
+          Juca
         </Link>
-        .
+        
       </p>
       {Settings.branding !== false && (
         <div className="hidden items-center md:block">
           <Link
-            aria-label="Rubix Studios"
+            aria-label="Josué Juca"
             className="font-semibold"
-            href="https://rubixstudios.com.au"
+            href="https://josuejuca.com/"
             target="_blank"
-            title="Rubix Studios"
+            title="Josué Juca"
           >
             <Image
-              alt="Rubix Studios logo"
-              aria-label="Rubix Studios logo"
+              alt="Docs backoffice main logo"
+              aria-label="Docs backoffice main logo"
               height={30}
               priority={false}
               src="/logo.svg"
-              title="Rubix Studios logo"
+              title="Docs backoffice main logo"
               width={30}
             />
           </Link>

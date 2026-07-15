@@ -12,6 +12,7 @@ import {
   rightsidebar,
   siteicon,
   sitename,
+  siteTitle,
   tableofcontent,
   totopscroll,
   twitterhandle,
@@ -60,7 +61,7 @@ export const Settings: AppSettings = {
   keywords,
   openGraph: {
     type: 'website',
-    title: sitename,
+    title: siteTitle,
     description,
     siteName: sitename,
     images: [

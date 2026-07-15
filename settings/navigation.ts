@@ -6,12 +6,17 @@ export const Navigations = [
     href: `/docs${PageRoutes[0].href}`,
   },
   {
-    title: 'Rubix',
-    href: 'https://rubixstudios.com.au',
+    title: 'quadraimob',
+    href: 'https://quadraimob.com.br',
+    external: true,
+  },
+  {
+    title: 'Status',
+    href: 'https://imogoserver.betteruptime.com/',
     external: true,
   },
 ]
 
 export const GitHubLink = {
-  href: 'https://github.com/rubixvi/rubix-documents',
+  href: 'https://github.com/josuejuca/docs.qb.juk.re',
 }
