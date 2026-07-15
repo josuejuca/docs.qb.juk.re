@@ -1,485 +1,140 @@
 [
   {
-    "slug": "/basic-setup/changelog",
-    "title": "Changelog",
-    "description": "Changelogs and improvements to the Documents projects.",
-    "content": "## Added\n\n**Linting and Formatting**:\n\n* Added `pnpm run lint` and `pnpm run lint:fix` scripts to automate linting tasks.\n* Added `pnpm run format` and `pnpm run format:check` scripts to ensure consistent code formatting.\n\n**SEO Enhancements**:\n\n* Added an SEO component to MDX pages to dynamically include `keywords` and `lastModified` metadata for improved SEO generation.\n\n## Updated\n\n**Next.js Upgrade**:\n\n* Upgraded the project from **Next.js 14** to **Next.js 15**, leveraging the latest features and performance improvements.\n\n**Codebase Improvements**:\n\n* Reordered imports across the project files for better consistency and readability.\n\n**Mermaid Component**:\n\n* Fixed an ID bug that caused rendering issues when multiple Mermaid diagrams were included in MDX pages.\n* Improved initialization and rendering logic to prevent duplicate diagram rendering.\n",
+    "slug": "/backoffice/acesso",
+    "title": "Acesso ao Backoffice de Certidões",
+    "description": "Aprenda como acessar o Backoffice de Certidões, realizar a autenticação e solucionar os principais problemas de acesso.",
+    "content": "![Tela de acesso ao Backoffice de Certidões](/images/login.png \"Acesso ao Backoffice de Certidões\")\n\n## Acessando o sistema\n\nO acesso ao **Backoffice de Certidões** é restrito aos usuários autorizados pela empresa.\n\nPara entrar no sistema, acesse o endereço disponibilizado pela equipe responsável e informe suas credenciais.\n\n### 1. Acesse a página de login\n\nAbra o endereço do Backoffice de Certidões em um navegador compatível.\n\n```text\nhttps://qb.juk.re/\n```\n\nSubstitua o endereço acima pela URL oficial do sistema.\n\n### 2. Informe suas credenciais\n\nNa página de autenticação, preencha os seguintes campos:\n\n* **E-mail:** endereço cadastrado no sistema;\n* **Senha:** senha vinculada à sua conta.\n\n### 3. Entre no sistema\n\nClique no botão **Entrar**.\n\nApós a validação das credenciais, você será direcionado ao dashboard do Backoffice de Certidões.\n\n> **Primeiro acesso**\n>\n> Caso ainda não tenha uma conta, solicite a criação do seu usuário ao administrador responsável pelo Backoffice de Certidões.\n\n## Credenciais de acesso\n\nPara realizar a autenticação, você precisará das seguintes informações:\n\n| Informação                 | Descrição                                                                             |\r\n| -------------------------- | ------------------------------------------------------------------------------------- |\r\n| **E-mail**                 | Endereço de e-mail cadastrado no Backoffice de Certidões.                             |\r\n| **Senha**                  | Senha vinculada à sua conta.                                                          |\r\n| **Código de autenticação** | Código temporário solicitado quando a autenticação em duas etapas estiver habilitada. |\n\n## Primeiro acesso\n\nNo primeiro acesso, o sistema poderá solicitar a confirmação ou o preenchimento de algumas informações.\n\nDependendo da configuração da sua conta, poderá ser necessário:\n\n1. Confirmar seus dados pessoais;\n2. Criar uma nova senha;\n\nApós concluir essas etapas, você será direcionado ao painel principal onde terá um tour introdutório.\n\n## Redefinição de senha\n\nCaso não se lembre da sua senha, utilize a opção **Esqueci minha senha**, disponível na página de login.\n\n![Tela de recuperação de senha do Backoffice de Certidões](/images/senha.png \"Acesso ao Backoffice de Certidões\")\n\n### 1. Selecione a opção de recuperação\n\nNa página de autenticação, clique em **Recuperar senha**.\n\n### 2. Informe seu e-mail\n\nDigite o endereço de e-mail cadastrado na sua conta.\n\n### 3. Verifique sua caixa de entrada\n\nO sistema enviará uma nova senha para o e-mail informado.\n\n> Recomendamos que você solicite a redefinição de senha diretamente ao administrador responsável pelo Backoffice de Certidões.\n\n## Como sair do sistema\n\nAo terminar de utilizar o Backoffice de Certidões, encerre sua sessão.\n\nIsso é especialmente importante quando o sistema for acessado em um computador compartilhado.\n\nPara sair:\n\n1. Clique no seu nome ou na imagem do seu perfil;\n2. Selecione a opção **Sair**;\n3. Aguarde o redirecionamento para a página de login.\n\n> **Computadores compartilhados**\n>\n> Não utilize a opção de salvar a senha em computadores compartilhados, públicos ou de terceiros.\n\n## Problemas comuns de acesso\n\n### E-mail ou senha incorretos\n\nCaso o sistema informe que as credenciais estão incorretas, confirme se:\n\n* O e-mail foi digitado corretamente;\n* A tecla `Caps Lock` está desativada;\n* Não existem espaços antes ou depois do e-mail;\n* A senha utilizada é a mais recente;\n* O navegador não preencheu automaticamente uma senha antiga.\n\nCaso o problema continue, utilize a opção **Esqueci minha senha** ou **entre em contato com o administrador do sistema**.\n\n### Usuário sem permissão\n\nSua conta pode estar ativa, mas sem autorização para acessar determinada página ou funcionalidade.\n\nNesse caso, entre em contato com o administrador do sistema e informe qual recurso você precisa acessar.\n\n### Conta bloqueada\n\nApós várias tentativas de autenticação sem sucesso, sua conta poderá ser temporariamente bloqueada.\n\nAguarde alguns minutos antes de tentar novamente.\n\nCaso o bloqueio continue, entre em contato com o suporte.\n\n### Página não carrega\n\nCaso a página de acesso não seja exibida corretamente:\n\n1. Atualize a página;\n2. Abra o sistema em uma janela anônima;\n3. Limpe o cache e os cookies do navegador;\n4. Teste outro navegador;\n5. Confirme sua conexão com a internet;\n6. Verifique se o endereço acessado está correto;\n7. Consulte o suporte para verificar a disponibilidade do sistema.\n\n## Navegadores recomendados\n\nPara uma melhor experiência, utilize versões atualizadas dos seguintes navegadores:\n\n* Google Chrome;\n* Microsoft Edge;\n* Mozilla Firefox;\n* Safari.\n\nNavegadores antigos ou desatualizados podem apresentar limitações de compatibilidade.\n\n## Segurança de acesso\n\nPara proteger sua conta e as informações processadas pelo sistema:\n\n* Não compartilhe suas credenciais;\n* Utilize uma senha exclusiva;\n* Ative a autenticação em duas etapas;\n* Encerre a sessão em computadores compartilhados;\n* Não acesse o sistema por links desconhecidos;\n* Confirme o endereço do sistema antes de informar sua senha;\n* Não envie sua senha por e-mail ou WhatsApp;\n* Comunique imediatamente qualquer atividade suspeita.\n\n## Próximos passos\n\nApós acessar o sistema, consulte as páginas abaixo:\n\n### Conhecendo o dashboard\n\nEntenda os indicadores, atalhos e informações exibidos no painel principal.\n\n[Conhecer o dashboard](/docs/backoffice/dashboard/)\n\n### Serviços e funcionalidades\n\nConheça os serviços disponíveis e aprenda a realizar a emissão de certidões.\n\n[Conhecer os serviços](/docs/backoffice/servicos/)\n\n## Suporte e contato\n\nSe não conseguir acessar o sistema, entre em contato com o suporte e informe:\n\n* Seu nome;\n* Seu e-mail de acesso;\n* O horário aproximado do problema;\n* A mensagem de erro apresentada;\n* A página que estava tentando acessar;\n* Uma captura de tela, quando possível.\n\nCanais de atendimento:\n\n* **E-mail:** [juca@imogo.com.br](mailto:juca@imogo.com.br)\n* **WhatsApp:** [(61) 98463-4855](https://wa.me/5561984634855)\n* **Site:** [josuejuca.com](https://josuejuca.com)\n",
     "_searchMeta": {
-      "cleanContent": "added linting and formatting: added pnpm run lint and pnpm run lint:fix scripts to automate linting tasks added pnpm run format and pnpm run format:check scripts to ensure consistent code formatting seo enhancements: added an seo component to mdx pages to dynamically include keywords and lastmodified metadata for improved seo generation updated next js upgrade: upgraded the project from next js 14 to next js 15 leveraging the latest features and performance improvements codebase improvements: reordered imports across the project files for better consistency and readability mermaid component: fixed an id bug that caused rendering issues when multiple mermaid diagrams were included in mdx pages improved initialization and rendering logic to prevent duplicate diagram rendering",
+      "cleanContent": "tela de acesso ao backoffice de certid es acessando o sistema o acesso ao backoffice de certid es restrito aos usu rios autorizados pela empresa para entrar no sistema acesse o endere o disponibilizado pela equipe respons vel e informe suas credenciais acesse a p gina de login abra o endere o do backoffice de certid es em um navegador compat vel substitua o endere o acima pela url oficial do sistema informe suas credenciais na p gina de autentica o preencha os seguintes campos: e-mail: endere o cadastrado no sistema senha: senha vinculada sua conta entre no sistema clique no bot o entrar ap s a valida o das credenciais voc ser direcionado ao dashboard do backoffice de certid es primeiro acesso caso ainda n o tenha uma conta solicite a cria o do seu usu rio ao administrador respons vel pelo backoffice de certid es credenciais de acesso para realizar a autentica o voc precisar das seguintes informa es: informa o descri o -------------------------- ------------------------------------------------------------------------------------- e-mail endere o de e-mail cadastrado no backoffice de certid es senha senha vinculada sua conta c digo de autentica o c digo tempor rio solicitado quando a autentica o em duas etapas estiver habilitada primeiro acesso no primeiro acesso o sistema poder solicitar a confirma o ou o preenchimento de algumas informa es dependendo da configura o da sua conta poder ser necess rio: confirmar seus dados pessoais criar uma nova senha ap s concluir essas etapas voc ser direcionado ao painel principal onde ter um tour introdut rio redefini o de senha caso n o se lembre da sua senha utilize a op o esqueci minha senha dispon vel na p gina de login tela de recupera o de senha do backoffice de certid es selecione a op o de recupera o na p gina de autentica o clique em recuperar senha informe seu e-mail digite o endere o de e-mail cadastrado na sua conta verifique sua caixa de entrada o sistema enviar uma nova senha para o e-mail informado recomendamos que voc solicite a redefini o de senha diretamente ao administrador respons vel pelo backoffice de certid es como sair do sistema ao terminar de utilizar o backoffice de certid es encerre sua sess o isso especialmente importante quando o sistema for acessado em um computador compartilhado para sair: clique no seu nome ou na imagem do seu perfil selecione a op o sair aguarde o redirecionamento para a p gina de login computadores compartilhados n o utilize a op o de salvar a senha em computadores compartilhados p blicos ou de terceiros problemas comuns de acesso e-mail ou senha incorretos caso o sistema informe que as credenciais est o incorretas confirme se: o e-mail foi digitado corretamente a tecla caps lock est desativada n o existem espa os antes ou depois do e-mail a senha utilizada a mais recente o navegador n o preencheu automaticamente uma senha antiga caso o problema continue utilize a op o esqueci minha senha ou entre em contato com o administrador do sistema usu rio sem permiss o sua conta pode estar ativa mas sem autoriza o para acessar determinada p gina ou funcionalidade nesse caso entre em contato com o administrador do sistema e informe qual recurso voc precisa acessar conta bloqueada ap s v rias tentativas de autentica o sem sucesso sua conta poder ser temporariamente bloqueada aguarde alguns minutos antes de tentar novamente caso o bloqueio continue entre em contato com o suporte p gina n o carrega caso a p gina de acesso n o seja exibida corretamente: atualize a p gina abra o sistema em uma janela an nima limpe o cache e os cookies do navegador teste outro navegador confirme sua conex o com a internet verifique se o endere o acessado est correto consulte o suporte para verificar a disponibilidade do sistema navegadores recomendados para uma melhor experi ncia utilize vers es atualizadas dos seguintes navegadores: google chrome microsoft edge mozilla firefox safari navegadores antigos ou desatualizados podem apresentar limita es de compatibilidade seguran a de acesso para proteger sua conta e as informa es processadas pelo sistema: n o compartilhe suas credenciais utilize uma senha exclusiva ative a autentica o em duas etapas encerre a sess o em computadores compartilhados n o acesse o sistema por links desconhecidos confirme o endere o do sistema antes de informar sua senha n o envie sua senha por e-mail ou whatsapp comunique imediatamente qualquer atividade suspeita pr ximos passos ap s acessar o sistema consulte as p ginas abaixo: conhecendo o dashboard entenda os indicadores atalhos e informa es exibidos no painel principal conhecer o dashboard servi os e funcionalidades conhe a os servi os dispon veis e aprenda a realizar a emiss o de certid es conhecer os servi os suporte e contato se n o conseguir acessar o sistema entre em contato com o suporte e informe: seu nome seu e-mail de acesso o hor rio aproximado do problema a mensagem de erro apresentada a p gina que estava tentando acessar uma captura de tela quando poss vel canais de atendimento: e-mail: juca imogo com br whatsapp: 61 98463-4855 site: josuejuca com",
       "headings": [
-        "Added",
-        "Updated"
+        "Acessando o sistema",
+        "Credenciais de acesso",
+        "Primeiro acesso",
+        "Redefinição de senha",
+        "Como sair do sistema",
+        "Problemas comuns de acesso",
+        "Navegadores recomendados",
+        "Segurança de acesso",
+        "Próximos passos",
+        "Suporte e contato"
       ],
       "keywords": [
-        "changelog",
-        "guide",
-        "nextjs",
-        "documents",
-        "Added",
-        "Updated",
-        "Linting and Formatting",
-        "SEO Enhancements",
-        "Next.js Upgrade",
-        "Next.js 14",
-        "Next.js 15",
-        "Codebase Improvements",
-        "Mermaid Component",
-        "pnpm run lint",
-        "pnpm run lint:fix",
-        "pnpm run format",
-        "pnpm run format:check",
-        "keywords",
-        "lastModified"
+        "acesso",
+        "login",
+        "autenticação",
+        "backoffice",
+        "certidões",
+        "quadraimob",
+        "Acessando o sistema",
+        "Credenciais de acesso",
+        "Primeiro acesso",
+        "Redefinição de senha",
+        "Como sair do sistema",
+        "Problemas comuns de acesso",
+        "Navegadores recomendados",
+        "Segurança de acesso",
+        "Próximos passos",
+        "Suporte e contato",
+        "Backoffice de Certidões",
+        "E-mail:",
+        "Senha:",
+        "Entrar",
+        "E-mail",
+        "Senha",
+        "Código de autenticação",
+        "Esqueci minha senha",
+        "Recuperar senha",
+        "Sair",
+        "Computadores compartilhados",
+        "entre em contato com o administrador do sistema",
+        "WhatsApp:",
+        "Site:",
+        "text\nhttps://qb.juk.re/",
+        "Substitua o endereço acima pela URL oficial do sistema.\n\n### 2. Informe suas credenciais\n\nNa página de autenticação, preencha os seguintes campos:\n\n* **E-mail:** endereço cadastrado no sistema;\n* **Senha:** senha vinculada à sua conta.\n\n### 3. Entre no sistema\n\nClique no botão **Entrar**.\n\nApós a validação das credenciais, você será direcionado ao dashboard do Backoffice de Certidões.\n\n> **Primeiro acesso**\n>\n> Caso ainda não tenha uma conta, solicite a criação do seu usuário ao administrador responsável pelo Backoffice de Certidões.\n\n## Credenciais de acesso\n\nPara realizar a autenticação, você precisará das seguintes informações:\n\n| Informação                 | Descrição                                                                             |\r\n| -------------------------- | ------------------------------------------------------------------------------------- |\r\n| **E-mail**                 | Endereço de e-mail cadastrado no Backoffice de Certidões.                             |\r\n| **Senha**                  | Senha vinculada à sua conta.                                                          |\r\n| **Código de autenticação** | Código temporário solicitado quando a autenticação em duas etapas estiver habilitada. |\n\n## Primeiro acesso\n\nNo primeiro acesso, o sistema poderá solicitar a confirmação ou o preenchimento de algumas informações.\n\nDependendo da configuração da sua conta, poderá ser necessário:\n\n1. Confirmar seus dados pessoais;\n2. Criar uma nova senha;\n\nApós concluir essas etapas, você será direcionado ao painel principal onde terá um tour introdutório.\n\n## Redefinição de senha\n\nCaso não se lembre da sua senha, utilize a opção **Esqueci minha senha**, disponível na página de login.\n\n![Tela de recuperação de senha do Backoffice de Certidões](/images/senha.png \"Acesso ao Backoffice de Certidões\")\n\n### 1. Selecione a opção de recuperação\n\nNa página de autenticação, clique em **Recuperar senha**.\n\n### 2. Informe seu e-mail\n\nDigite o endereço de e-mail cadastrado na sua conta.\n\n### 3. Verifique sua caixa de entrada\n\nO sistema enviará uma nova senha para o e-mail informado.\n\n> Recomendamos que você solicite a redefinição de senha diretamente ao administrador responsável pelo Backoffice de Certidões.\n\n## Como sair do sistema\n\nAo terminar de utilizar o Backoffice de Certidões, encerre sua sessão.\n\nIsso é especialmente importante quando o sistema for acessado em um computador compartilhado.\n\nPara sair:\n\n1. Clique no seu nome ou na imagem do seu perfil;\n2. Selecione a opção **Sair**;\n3. Aguarde o redirecionamento para a página de login.\n\n> **Computadores compartilhados**\n>\n> Não utilize a opção de salvar a senha em computadores compartilhados, públicos ou de terceiros.\n\n## Problemas comuns de acesso\n\n### E-mail ou senha incorretos\n\nCaso o sistema informe que as credenciais estão incorretas, confirme se:\n\n* O e-mail foi digitado corretamente;\n* A tecla"
       ]
     }
   },
   {
-    "slug": "/basic-setup",
-    "title": "Introduction",
-    "description": "This section provides an overview of how to get started with the Documents, Next.js Document Starter Kit.",
-    "content": "![Banner](/images/banner.png \"Documents\")\n\n## Documents\n\n**Documents** is a lightweight, modular starter kit built with **Next.js**, **React**, **Tailwind CSS**, and **TypeScript**. It’s designed to help you\nlaunch structured, professional documentation without spending time on boilerplate.\n\nWhether you're building product manuals, internal systems guides, or dev documentation, Documents gives you a clean foundation that’s easy to\nextend and maintain.\n\n## Why use Documents?\n\nThis kit was built to simplify how teams manage and publish documentation. It works across projects of all sizes—from a single\nreadme to enterprise knowledge bases.\n\nWith MDX, reusable components, and Tailwind styling, it keeps your workflow efficient without compromising flexibility.\n\nUse it for:\n\n* **Product Guides** – Setup, usage, and troubleshooting\n* **Internal Docs** – Processes, policies, and team references\n* **Technical Manuals** – APIs, SDKs, architecture walkthroughs\n\nCustomize the UI and structure to match your brand or workflow—no lock-in.\n\n## Core Features\n\n| Feature                              | Description                                                                 |\n| ------------------------------------ | --------------------------------------------------------------------------- |\n| **Write in Markdown/MDX**            | Combine Markdown with components and Mermaid.js for rich content.           |\n| **Flexible Navigation**              | Multi-level menus, page hierarchy, and auto-generated TOCs.                 |\n| **Code Support**                     | Syntax highlighting, code tabs, and one-click copy.                         |\n| **Search**                           | Fuzzy matching with highlight and instant results.                          |\n| **Responsive Design**                | Built-in light/dark mode with mobile support.                               |\n| **Math + Tables**                    | LaTeX rendering and clean table styling.                                    |\n| **SEO Defaults**                     | Preconfigured meta, Open Graph, and structured data.                        |\n| **AI Docs (Upcoming)**               | AI tools for smart search and content generation (coming soon).             |\n\n## Using This Kit\n\nNavigation is on the left. Pages flow from setup to advanced features, but you're free to jump around.\n\nUse the table of contents on the right to skip through sections.\n\nStart with the [Installation Guide](/docs/basic-setup/installation).\n\n## Community Support\n\nGot questions? Reach out via:\n\n* [GitHub](https://github.com/rubixvi/rubix-documents)\n* [Twitter](https://x.com/rubixstory)\n* [Facebook](https://www.facebook.com/rubixstudios)\n",
+    "slug": "/backoffice",
+    "title": "Introdução ao Backoffice de Certidões",
+    "description": "Esta seção apresenta uma visão geral do Backoffice de Certidões, sistema responsável por automatizar a emissão de certidões negativas e a geração de relatórios.",
+    "content": "![Dashboard do Backoffice de Certidões](/images/dashboard.png \"Backoffice de Certidões\")\n\n## O que é o Backoffice de Certidões?\n\nO **Backoffice de Certidões** é um sistema desenvolvido para automatizar a emissão de certidões negativas e a geração de relatórios da **quadraimob ReVenda**.\n\nA plataforma tem como objetivo agilizar os processos internos, reduzir tarefas manuais e aumentar a eficiência operacional. Por meio dela, os usuários podem solicitar, acompanhar, organizar e emitir certidões de forma rápida e automatizada.\n\nEsta documentação apresenta os principais recursos do sistema, desde o acesso inicial até funcionalidades mais avançadas, ajudando você a aproveitar todos os recursos disponíveis.\n\n## O que o sistema oferece?\n\nO Backoffice de Certidões reúne diferentes automações e ferramentas para apoiar as atividades operacionais da empresa.\n\nEntre as principais funcionalidades, estão:\n\n* **Emissão de certidões para corretores** — Automatiza a solicitação e a emissão de certidões negativas relacionadas a corretores.\n* **Emissão de certidões para pessoas físicas** — Automatiza a emissão de certidões negativas utilizando os dados de uma pessoa física.\n* **Emissão de certidões para pessoas jurídicas** — Automatiza a emissão de certidões negativas utilizando os dados de uma empresa.\n* **Hub de certidões** — Centraliza, em um único local, os acessos e recursos necessários para a emissão manual de certidões.\n* **Emissão em massa de certidões de regularidade do CRECI** — Permite emitir certidões de regularidade para vários corretores em uma única operação.\n* **Relatórios da quadraimob ReVenda** — Gera relatórios detalhados sobre os anúncios da plataforma, incluindo informações dos portais e indicadores de desempenho.\n\n## Certidões negativas disponíveis\n\nAtualmente, o sistema oferece suporte às seguintes certidões:\n\n| Certidão            | Descrição                                                                                                                          |\r\n| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |\r\n| **CRECI-DF**        | Certidão de regularidade emitida pelo Conselho Regional de Corretores de Imóveis do Distrito Federal.                              |\r\n| **SEFAZ-DF**        | Certidão negativa de débitos emitida pela Secretaria de Estado de Economia do Distrito Federal.                                    |\r\n| **Receita Federal** | Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa da União, emitida pela Receita Federal e pela PGFN. |\r\n| **TRF1**            | Certidões negativas cíveis e criminais emitidas pelo Tribunal Regional Federal da 1ª Região.                                       |\r\n| **TJDFT**           | Certidão judicial de distribuição, também conhecida como certidão de Nada Consta.                                                  |\r\n| **TRT10**           | Certidão Eletrônica de Ações Trabalhistas, também conhecida como CEAT.                                                             |\r\n| **TST**             | Certidão Negativa de Débitos Trabalhistas, também conhecida como CNDT.                                                             |\n\n## Suporte e contato\n\nEm caso de dúvidas, dificuldades de acesso ou problemas durante a emissão de certidões, entre em contato pelos canais abaixo:\n\n* **E-mail:** [juca@imogo.com.br](mailto:juca@imogo.com.br)\n* **WhatsApp:** (61) 98463-4855\n* **Site:** josuejuca.com\n",
     "_searchMeta": {
-      "cleanContent": "banner documents documents is a lightweight modular starter kit built with next js react tailwind css and typescript it s designed to help you launch structured professional documentation without spending time on boilerplate whether you re building product manuals internal systems guides or dev documentation documents gives you a clean foundation that s easy to extend and maintain why use documents this kit was built to simplify how teams manage and publish documentation it works across projects of all sizes from a single readme to enterprise knowledge bases with mdx reusable components and tailwind styling it keeps your workflow efficient without compromising flexibility use it for: product guides setup usage and troubleshooting internal docs processes policies and team references technical manuals apis sdks architecture walkthroughs customize the ui and structure to match your brand or workflow no lock-in core features feature description------------------------------------ ---------------------------------------------------------------------------write in markdown mdx combine markdown with components and mermaid js for rich content flexible navigation multi-level menus page hierarchy and auto-generated tocs code support syntax highlighting code tabs and one-click copy search fuzzy matching with highlight and instant results responsive design built-in light dark mode with mobile support math tables latex rendering and clean table styling seo defaults preconfigured meta open graph and structured data ai docs upcoming ai tools for smart search and content generation coming soon using this kit navigation is on the left pages flow from setup to advanced features but you re free to jump around use the table of contents on the right to skip through sections start with the installation guide community support got questions reach out via: github twitter facebook",
+      "cleanContent": "dashboard do backoffice de certid es o que o backoffice de certid es o backoffice de certid es um sistema desenvolvido para automatizar a emiss o de certid es negativas e a gera o de relat rios da quadraimob revenda a plataforma tem como objetivo agilizar os processos internos reduzir tarefas manuais e aumentar a efici ncia operacional por meio dela os usu rios podem solicitar acompanhar organizar e emitir certid es de forma r pida e automatizada esta documenta o apresenta os principais recursos do sistema desde o acesso inicial at funcionalidades mais avan adas ajudando voc a aproveitar todos os recursos dispon veis o que o sistema oferece o backoffice de certid es re ne diferentes automa es e ferramentas para apoiar as atividades operacionais da empresa entre as principais funcionalidades est o: emiss o de certid es para corretores automatiza a solicita o e a emiss o de certid es negativas relacionadas a corretores emiss o de certid es para pessoas f sicas automatiza a emiss o de certid es negativas utilizando os dados de uma pessoa f sica emiss o de certid es para pessoas jur dicas automatiza a emiss o de certid es negativas utilizando os dados de uma empresa hub de certid es centraliza em um nico local os acessos e recursos necess rios para a emiss o manual de certid es emiss o em massa de certid es de regularidade do creci permite emitir certid es de regularidade para v rios corretores em uma nica opera o relat rios da quadraimob revenda gera relat rios detalhados sobre os an ncios da plataforma incluindo informa es dos portais e indicadores de desempenho certid es negativas dispon veis atualmente o sistema oferece suporte s seguintes certid es: certid o descri o ------------------- ---------------------------------------------------------------------------------------------------------------------------------- creci-df certid o de regularidade emitida pelo conselho regional de corretores de im veis do distrito federal sefaz-df certid o negativa de d bitos emitida pela secretaria de estado de economia do distrito federal receita federal certid o de d bitos relativos a cr ditos tribut rios federais e d vida ativa da uni o emitida pela receita federal e pela pgfn trf1 certid es negativas c veis e criminais emitidas pelo tribunal regional federal da 1 regi o tjdft certid o judicial de distribui o tamb m conhecida como certid o de nada consta trt10 certid o eletr nica de a es trabalhistas tamb m conhecida como ceat tst certid o negativa de d bitos trabalhistas tamb m conhecida como cndt suporte e contato em caso de d vidas dificuldades de acesso ou problemas durante a emiss o de certid es entre em contato pelos canais abaixo: e-mail: juca imogo com br whatsapp: 61 98463-4855 site: josuejuca com",
       "headings": [
-        "Documents",
-        "Why use Documents?",
-        "Core Features",
-        "Using This Kit",
-        "Community Support"
+        "O que é o Backoffice de Certidões?",
+        "O que o sistema oferece?",
+        "Certidões negativas disponíveis",
+        "Suporte e contato"
       ],
       "keywords": [
-        "introduction",
-        "guide",
-        "nextjs",
-        "documents",
-        "Documents",
-        "Why use Documents?",
-        "Core Features",
-        "Using This Kit",
-        "Community Support",
-        "Next.js",
-        "React",
-        "Tailwind CSS",
-        "TypeScript",
-        "Product Guides",
-        "Internal Docs",
-        "Technical Manuals",
-        "Write in Markdown/MDX",
-        "Flexible Navigation",
-        "Code Support",
-        "Search",
-        "Responsive Design",
-        "Math + Tables",
-        "SEO Defaults",
-        "AI Docs (Upcoming)"
+        "introdução",
+        "guia",
+        "rpa",
+        "documentos",
+        "backoffice",
+        "certidões",
+        "quadraimob",
+        "O que é o Backoffice de Certidões?",
+        "O que o sistema oferece?",
+        "Certidões negativas disponíveis",
+        "Suporte e contato",
+        "Backoffice de Certidões",
+        "quadraimob ReVenda",
+        "Emissão de certidões para corretores",
+        "Emissão de certidões para pessoas físicas",
+        "Emissão de certidões para pessoas jurídicas",
+        "Hub de certidões",
+        "Emissão em massa de certidões de regularidade do CRECI",
+        "Relatórios da quadraimob ReVenda",
+        "CRECI-DF",
+        "SEFAZ-DF",
+        "Receita Federal",
+        "TRF1",
+        "TJDFT",
+        "TRT10",
+        "TST",
+        "E-mail:",
+        "WhatsApp:",
+        "Site:"
       ]
     }
   },
   {
-    "slug": "/basic-setup/installation",
-    "title": "Installation",
-    "description": "This guide covers the installation of Documents and how to edit your new project.",
-    "content": "To install and edit the Documents, you need to have several prerequisites in place. Here's a list of all the essential pre-requisites\nfor setting up and working on this project.\n\n[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Frubixvi%2Frubix-documents\\&project-name=my-documents\\&repository-name=my-documents\\&demo-title=Documents\\&demo-description=This%20Document%20Starter%20Kit%20is%20developed%20with%20Next.js%2C%20Tailwind%20CSS%20and%20TypeScript.%20It%20serves%20as%20a%20flexible%20and%20scalable%20foundation%20for%20building%20documentation%20websites%20or%20content-driven%20projects.\\&demo-url=https%3A%2F%2Frubix-documents.vercel.app%2F\\&demo-image=https%3A%2F%2Fgithub.com%2Frubixvi%2Frubix-documents%2Fblob%2Fmain%2Fpublic%2Fscreens%2Fscreen-1.png)\n\n## Prerequisites\n\n## Installation\n\n## Optional\n\n## Important Information\n\nThe project's search functionality relies on the Husky's automation to build `search-data/documents.json` ensure git commit is performed to generate this file.\n",
+    "slug": "/backoffice/servicos",
+    "title": "Serviços e funcionalidades",
+    "description": "Conheça os serviços, automações e recursos disponíveis no Backoffice de Certidões.",
+    "content": "![Serviços do Backoffice de Certidões](/images/dashboard.png \"Serviços e funcionalidades\")\n\n## Visão geral\n\nO **Backoffice de Certidões** reúne serviços e automações desenvolvidos para agilizar a emissão de certidões, reduzir tarefas manuais e facilitar o acompanhamento das solicitações realizadas pela equipe.\n\nPor meio do sistema, é possível emitir certidões para corretores, pessoas físicas e pessoas jurídicas, além de acessar ferramentas auxiliares, consultar o histórico de emissões e gerar relatórios da **Quadraimob ReVenda**.\n\n## Serviços disponíveis\n\nAtualmente, o sistema disponibiliza os seguintes serviços:\n\n* Emissão de certidões para corretores;\n* Emissão de certidões para pessoas físicas;\n* Emissão de certidões para pessoas jurídicas;\n* Emissão em massa de certidões do CRECI;\n* Hub de certidões;\n* Histórico de emissões;\n* Relatórios da Quadraimob ReVenda.\n\n## Emissão de certidões para corretores\n\nEste serviço permite emitir automaticamente as certidões necessárias para análise e validação de corretores.\n\nPara iniciar uma emissão, normalmente será necessário informar:\n\n* Nome completo do corretor;\n* CPF;\n* Nome da mãe do corretor;\n* Número de inscrição no CRECI;\n\nApós o preenchimento dos dados, o sistema inicia o processo de emissão das certidões disponíveis.\n\n### Certidões emitidas\n\nAs certidões emitidas para corretores incluem:\n\n| Certidão            | Descrição                                                             |\r\n| ------------------- | --------------------------------------------------------------------- |\r\n| **CRECI-DF**        | Certidão de regularidade profissional do corretor.                    |\r\n| **TJDFT**           | Certidão judicial de distribuição, também conhecida como Nada Consta Especial. |\r\n| **TRT10**           | Certidão Eletrônica de Ações Trabalhistas.                            |\n\n> **Importante**\n>\n> Os dados devem ser informados corretamente. Informações incorretas podem gerar falhas na emissão, resultados inválidos ou certidões emitidas para outra pessoa.\n\n### Como realizar uma emissão para corretores\n\n1. Acesse o menu **Emitir Certidões Corretor**;\n2. Preencha os dados solicitados;\n3. Revise as informações informadas;\n4. Clique no botão de emissão;\n5. Aguarde o processamento;\n6. Baixe os documentos após a conclusão.\n\n![Certidão para corretor](/images/corretor.png \"Certidão para corretor\")\n\n## Emissão de certidões para pessoas físicas\n\nEste serviço permite emitir certidões negativas utilizando os dados de uma pessoa física.\n\nOs dados normalmente solicitados são:\n\n* Nome completo;\n* CPF;\n* Data de nascimento;\n* Nome da mãe, quando necessário;\n\nO sistema utiliza essas informações para acessar os serviços responsáveis pela emissão dos documentos.\n\n### Como realizar uma emissão para pessoas físicas\n\n1. Acesse o menu **Emitir Certidões CPF**;\n2. Informe os dados da pessoa;\n3. Selecione as certidões desejadas;\n4. Confirme as informações;\n5. Inicie a emissão;\n6. Acompanhe o andamento da solicitação;\n7. Faça o download dos documentos concluídos.\n\n> **Atenção**\n>\n> Confirme todos os dados antes de iniciar a emissão. Informações incorretas podem causar falhas, resultados inválidos ou certidões emitidas para outra pessoa.\n\n## Emissão de certidões para pessoas jurídicas\n\nEste serviço permite emitir certidões relacionadas a empresas e outras pessoas jurídicas.\n\nOs dados normalmente solicitados são:\n\n* CNPJ;\n",
     "_searchMeta": {
-      "cleanContent": "to install and edit the documents you need to have several prerequisites in place here s a list of all the essential pre-requisites for setting up and working on this project deploy with vercel https: vercel com new clone repository-url https 3a 2f 2fgithub com 2frubixvi 2frubix-documents project-name my-documents repository-name my-documents demo-title documents demo-description this 20document 20starter 20kit 20is 20developed 20with 20next js 2c 20tailwind 20css 20and 20typescript 20it 20serves 20as 20a 20flexible 20and 20scalable 20foundation 20for 20building 20documentation 20websites 20or 20content-driven 20projects demo-url https 3a 2f 2frubix-documents vercel app 2f demo-image https 3a 2f 2fgithub com 2frubixvi 2frubix-documents 2fblob 2fmain 2fpublic 2fscreens 2fscreen-1 png prerequisites installation optional important information the project s search functionality relies on the husky s automation to build search-data documents json ensure git commit is performed to generate this file",
+      "cleanContent": "servi os do backoffice de certid es vis o geral o backoffice de certid es re ne servi os e automa es desenvolvidos para agilizar a emiss o de certid es reduzir tarefas manuais e facilitar o acompanhamento das solicita es realizadas pela equipe por meio do sistema poss vel emitir certid es para corretores pessoas f sicas e pessoas jur dicas al m de acessar ferramentas auxiliares consultar o hist rico de emiss es e gerar relat rios da quadraimob revenda servi os dispon veis atualmente o sistema disponibiliza os seguintes servi os: emiss o de certid es para corretores emiss o de certid es para pessoas f sicas emiss o de certid es para pessoas jur dicas emiss o em massa de certid es do creci hub de certid es hist rico de emiss es relat rios da quadraimob revenda emiss o de certid es para corretores este servi o permite emitir automaticamente as certid es necess rias para an lise e valida o de corretores para iniciar uma emiss o normalmente ser necess rio informar: nome completo do corretor cpf nome da m e do corretor n mero de inscri o no creci ap s o preenchimento dos dados o sistema inicia o processo de emiss o das certid es dispon veis certid es emitidas as certid es emitidas para corretores incluem: certid o descri o ------------------- --------------------------------------------------------------------- creci-df certid o de regularidade profissional do corretor tjdft certid o judicial de distribui o tamb m conhecida como nada consta especial trt10 certid o eletr nica de a es trabalhistas importante os dados devem ser informados corretamente informa es incorretas podem gerar falhas na emiss o resultados inv lidos ou certid es emitidas para outra pessoa como realizar uma emiss o para corretores acesse o menu emitir certid es corretor preencha os dados solicitados revise as informa es informadas clique no bot o de emiss o aguarde o processamento baixe os documentos ap s a conclus o certid o para corretor emiss o de certid es para pessoas f sicas este servi o permite emitir certid es negativas utilizando os dados de uma pessoa f sica os dados normalmente solicitados s o: nome completo cpf data de nascimento nome da m e quando necess rio o sistema utiliza essas informa es para acessar os servi os respons veis pela emiss o dos documentos como realizar uma emiss o para pessoas f sicas acesse o menu emitir certid es cpf informe os dados da pessoa selecione as certid es desejadas confirme as informa es inicie a emiss o acompanhe o andamento da solicita o fa a o download dos documentos conclu dos aten o confirme todos os dados antes de iniciar a emiss o informa es incorretas podem causar falhas resultados inv lidos ou certid es emitidas para outra pessoa emiss o de certid es para pessoas jur dicas este servi o permite emitir certid es relacionadas a empresas e outras pessoas jur dicas os dados normalmente solicitados s o: cnpj",
       "headings": [
-        "Prerequisites",
-        "Installation",
-        "Optional",
-        "Important Information"
+        "Visão geral",
+        "Serviços disponíveis",
+        "Emissão de certidões para corretores",
+        "Emissão de certidões para pessoas físicas",
+        "Emissão de certidões para pessoas jurídicas"
       ],
       "keywords": [
-        "installation",
-        "github",
-        "node",
-        "guide",
-        "nextjs",
-        "documents",
-        "Prerequisites",
-        "Installation",
-        "Optional",
-        "Important Information",
-        "search-data/documents.json"
-      ]
-    }
-  },
-  {
-    "slug": "/basic-setup/setup",
-    "title": "Setup",
-    "description": "Setting up and configuring your documentation project",
-    "content": "Setting up your new documentation project is straightforward. Most of the essential project settings can be configured within the `settings` folder.\n\n## Settings\n\nThis section provides the core settings for your documentation site, such as defining the site's URL, site icon and title.\n\n```tsx showLineNumbers\nexport const url = \"\"                 // The URL for your documentation site\nexport const siteicon = \"\"            // Icon displayed next to the site name in the header\nexport const sitename = \"\"            // Title of your documentation site\n```\n\n## Google Tags\n\nThis section allows you to integrate Google Tag Manager into your documentation project. You can add your GTM code and configure whether it's connected.\n\n```tsx showLineNumbers\nexport const gtm = \"\"                 // Add your Google Tag Manager code here\nexport const gtmconnected = true      // Set to true if GTM is connected, otherwise set to false\n```\n\n## Search Engine\n\nConfigure essential SEO settings to ensure your documentation site is optimized for search engines. This includes meta descriptions, keywords and social media sharing details like images and alt text.\n\n```tsx showLineNumbers\nexport const description = \"\"         // Description of your documentation site for SEO\nexport const keywords = [\"\", \"\"]      // List of SEO keywords for your documentation site\nexport const urlimage = \"\"            // The URL of the image used when sharing on social media)\nexport const imagealt = \"\"            // Alt text for shared images, helpful for screen readers\nexport const twitterhandle = \"\"       // Your company’s Twitter handle for social sharing\n```\n\n## Footer Branding\n\nThe footer settings allow you to customize the company information displayed at the bottom of the site. You can add the company name and the URL that the name will link to.\n\n```tsx showLineNumbers\nexport const companyname = \"\"         // The company name displayed in the copyright section\nexport const companylink = \"\"         // The URL your company name should link to\n```\n\n## General Layout\n\nThe layout settings control the appearance and functionality of various elements of the documentation site, such as branding, the right sidebar, feedback options, table of contents, and scroll-to-top functionality.\n\n```tsx showLineNumbers\nexport const branding = true          // Set to true to display our branding elements\nexport const rightsidebar = true      // Set to true to enable the right sidebar with feedback, table of contents and scroll-to-top\nexport const feedbackedit = true      // Control to enable/disable feedback on GitHub\nexport const tableofcontent = true    // Control to enable/disable the generated table of contents\nexport const totopscroll = true       // Control to enable/disable scroll-to-top button\n```\n\n## Github Control\n\nIf your MDX files are hosted on GitHub, you can configure the project to load documents directly from there. This option can be useful for syncing documentation updates directly with your repository.\n\n```tsx showLineNumbers\nexport const loadfromgithub = false   // Set to true to load your MDX documents directly from GitHub\n```\n\n## Project Structure\n",
-    "_searchMeta": {
-      "cleanContent": "setting up your new documentation project is straightforward most of the essential project settings can be configured within the settings folder settings this section provides the core settings for your documentation site such as defining the site s url site icon and title google tags this section allows you to integrate google tag manager into your documentation project you can add your gtm code and configure whether it s connected search engine configure essential seo settings to ensure your documentation site is optimized for search engines this includes meta descriptions keywords and social media sharing details like images and alt text footer branding the footer settings allow you to customize the company information displayed at the bottom of the site you can add the company name and the url that the name will link to general layout the layout settings control the appearance and functionality of various elements of the documentation site such as branding the right sidebar feedback options table of contents and scroll-to-top functionality github control if your mdx files are hosted on github you can configure the project to load documents directly from there this option can be useful for syncing documentation updates directly with your repository project structure",
-      "headings": [
-        "Settings",
-        "Google Tags",
-        "Search Engine",
-        "Footer Branding",
-        "General Layout",
-        "Github Control",
-        "Project Structure"
-      ],
-      "keywords": [
-        "setup",
-        "configuration",
-        "layout",
-        "Google",
-        "SEO",
-        "nextjs",
-        "documents",
-        "Settings",
-        "Google Tags",
-        "Search Engine",
-        "Footer Branding",
-        "General Layout",
-        "Github Control",
-        "Project Structure",
-        "settings",
-        "tsx showLineNumbers\nexport const url = \"\"                 // The URL for your documentation site\nexport const siteicon = \"\"            // Icon displayed next to the site name in the header\nexport const sitename = \"\"            // Title of your documentation site",
-        "## Google Tags\n\nThis section allows you to integrate Google Tag Manager into your documentation project. You can add your GTM code and configure whether it's connected.",
-        "tsx showLineNumbers\nexport const gtm = \"\"                 // Add your Google Tag Manager code here\nexport const gtmconnected = true      // Set to true if GTM is connected, otherwise set to false",
-        "## Search Engine\n\nConfigure essential SEO settings to ensure your documentation site is optimized for search engines. This includes meta descriptions, keywords and social media sharing details like images and alt text.",
-        "tsx showLineNumbers\nexport const description = \"\"         // Description of your documentation site for SEO\nexport const keywords = [\"\", \"\"]      // List of SEO keywords for your documentation site\nexport const urlimage = \"\"            // The URL of the image used when sharing on social media)\nexport const imagealt = \"\"            // Alt text for shared images, helpful for screen readers\nexport const twitterhandle = \"\"       // Your company’s Twitter handle for social sharing",
-        "## Footer Branding\n\nThe footer settings allow you to customize the company information displayed at the bottom of the site. You can add the company name and the URL that the name will link to.",
-        "tsx showLineNumbers\nexport const companyname = \"\"         // The company name displayed in the copyright section\nexport const companylink = \"\"         // The URL your company name should link to",
-        "## General Layout\n\nThe layout settings control the appearance and functionality of various elements of the documentation site, such as branding, the right sidebar, feedback options, table of contents, and scroll-to-top functionality.",
-        "tsx showLineNumbers\nexport const branding = true          // Set to true to display our branding elements\nexport const rightsidebar = true      // Set to true to enable the right sidebar with feedback, table of contents and scroll-to-top\nexport const feedbackedit = true      // Control to enable/disable feedback on GitHub\nexport const tableofcontent = true    // Control to enable/disable the generated table of contents\nexport const totopscroll = true       // Control to enable/disable scroll-to-top button",
-        "## Github Control\n\nIf your MDX files are hosted on GitHub, you can configure the project to load documents directly from there. This option can be useful for syncing documentation updates directly with your repository.",
-        "tsx showLineNumbers\nexport const loadfromgithub = false   // Set to true to load your MDX documents directly from GitHub"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/cards",
-    "title": "Cards",
-    "description": "Explore and implement various card styles, including small, large and image cards.",
-    "content": "This section introduces the different card styles available in the system, from compact small cards to visually rich image cards. Each example is paired with JSX code snippets, providing you with a practical guide to incorporate these components seamlessly into your project.\n\n## Small Card\n\n```jsx\n<CardGrid>\n  <Card\n    title=\"Instructions\"\n    href=\"/docs/basic-setup/installation\"\n    icon=\"alignJustify\"\n    variant=\"small\"\n    description=\"test description\"\n  />\n  <Card\n    title=\"Setup\"\n    href=\"/docs/basic-setup/setup\"\n    icon=\"alignJustify\"\n    variant=\"small\"\n  />\n  <Card\n    title=\"Rubix Studios\"\n    href=\"https://rubixstudios.com.au\"\n    icon=\"alignJustify\"\n    external={true}\n    variant=\"small\"\n  />\n</CardGrid>\n```\n\n## Large Card\n\n```jsx\n<CardGrid>\n  <Card\n    subtitle=\"Instructions\"\n    title=\"Installation\"\n    description=\"Get started with Documents using our quick start installation guide to get your project started.\"\n    href=\"/docs/basic-setup/installation\"\n  />\n  <Card\n    subtitle=\"Setup\"\n    title=\"Site Settings\"\n    description=\"Setting up your Documents projects layout, links and search engine optimisation.\"\n    href=\"/docs/basic-setup/setup\"\n  />\n  <Card\n    subtitle=\"Support\"\n    title=\"Rubix Studios\"\n    description=\"Australia's leading branding, marketing and web development company.\"\n    href=\"https://rubixstudios.com.au\"\n    external={true}\n  />\n</CardGrid>\n```\n\n## Image Card\n\n```jsx\n<CardGrid>\n  <Card\n    title=\"Instructions\"\n    href=\"/docs/introduction/installation\"\n    image=\"/images/og-image.png\"\n    variant=\"image\"\n  />\n  <Card\n    title=\"Setup\"\n    href=\"/docs/introduction/setup\"\n    image=\"/images/og-image.png\"\n    variant=\"image\"\n  />\n  <Card\n    title=\"Rubix Studios\"\n    href=\"https://www.rubixstudios.com.au\"\n    image=\"/images/og-image.png\"\n    external={true}\n    variant=\"image\"\n  />\n</CardGrid>\n```\n",
-    "_searchMeta": {
-      "cleanContent": "this section introduces the different card styles available in the system from compact small cards to visually rich image cards each example is paired with jsx code snippets providing you with a practical guide to incorporate these components seamlessly into your project small card large card image card",
-      "headings": [
-        "Small Card",
-        "Large Card",
-        "Image Card"
-      ],
-      "keywords": [
-        "Small Card",
-        "Large Card",
-        "Image Card",
-        "jsx\n<CardGrid>\n  <Card\n    title=\"Instructions\"\n    href=\"/docs/basic-setup/installation\"\n    icon=\"alignJustify\"\n    variant=\"small\"\n    description=\"test description\"\n  />\n  <Card\n    title=\"Setup\"\n    href=\"/docs/basic-setup/setup\"\n    icon=\"alignJustify\"\n    variant=\"small\"\n  />\n  <Card\n    title=\"Rubix Studios\"\n    href=\"https://rubixstudios.com.au\"\n    icon=\"alignJustify\"\n    external={true}\n    variant=\"small\"\n  />\n</CardGrid>",
-        "## Large Card",
-        "jsx\n<CardGrid>\n  <Card\n    subtitle=\"Instructions\"\n    title=\"Installation\"\n    description=\"Get started with Documents using our quick start installation guide to get your project started.\"\n    href=\"/docs/basic-setup/installation\"\n  />\n  <Card\n    subtitle=\"Setup\"\n    title=\"Site Settings\"\n    description=\"Setting up your Documents projects layout, links and search engine optimisation.\"\n    href=\"/docs/basic-setup/setup\"\n  />\n  <Card\n    subtitle=\"Support\"\n    title=\"Rubix Studios\"\n    description=\"Australia's leading branding, marketing and web development company.\"\n    href=\"https://rubixstudios.com.au\"\n    external={true}\n  />\n</CardGrid>",
-        "## Image Card",
-        "jsx\n<CardGrid>\n  <Card\n    title=\"Instructions\"\n    href=\"/docs/introduction/installation\"\n    image=\"/images/og-image.png\"\n    variant=\"image\"\n  />\n  <Card\n    title=\"Setup\"\n    href=\"/docs/introduction/setup\"\n    image=\"/images/og-image.png\"\n    variant=\"image\"\n  />\n  <Card\n    title=\"Rubix Studios\"\n    href=\"https://www.rubixstudios.com.au\"\n    image=\"/images/og-image.png\"\n    external={true}\n    variant=\"image\"\n  />\n</CardGrid>"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/diagrams",
-    "title": "Diagrams",
-    "description": "Add various diagram types, including flowcharts, decision trees and entity-relationship diagrams.",
-    "content": "Diagrams are powerful tools for visualizing processes, relationships, and decisions. This section showcases different types of diagrams created using **Mermaid**, complete with examples and reusable code snippets to integrate into your projects.\n\n## Flowchart\n\nA flowchart represents a sequence of steps or processes in a visual format. Use this diagram to map workflows, decision-making processes, or operational flows.\n\n```jsx\n<Mermaid chart=\"graph TD\nStart --> Task1\nTask1 --> Task2\nTask2 --> End\" />\n```\n\n## Decision Tree\n\nDecision trees illustrate choices and possible outcomes, making them ideal for decision-making workflows or processes involving multiple paths.\n\n```jsx\n<Mermaid chart=\"graph TD\n  A[Start] --> B{Is it raining?}\n  B -->|Yes| C[Take an umbrella]\n  B -->|No| D[Enjoy the weather]\n  C --> E[Go outside]\n  D --> E\" \n/>\n```\n\n## Entity-Relationship Diagram\n\nEntity-relationship diagrams (ERDs) are used to model relationships between entities in a system. They are widely used in database design and system architecture planning.\n\n```jsx\n<Mermaid chart=\"erDiagram\n  CUSTOMER ||--o{ ORDER : places\n  ORDER ||--|{ LINE-ITEM : contains\n  PRODUCT ||--o{ LINE-ITEM : included in\n  CUSTOMER {\n    string name\n    string email\n  }\n  ORDER {\n    int orderNumber\n    date orderDate\n  }\n  LINE-ITEM {\n    int quantity\n    float price\n  }\n  PRODUCT {\n    int productId\n    string name\n    float price\n  }\" \n/>\n```\n\nEach of these diagrams serves a specific purpose and Mermaid makes it easy to generate them dynamically. Feel free to experiment with the provided code snippets and adapt them to your needs.\n",
-    "_searchMeta": {
-      "cleanContent": "diagrams are powerful tools for visualizing processes relationships and decisions this section showcases different types of diagrams created using mermaid complete with examples and reusable code snippets to integrate into your projects flowchart a flowchart represents a sequence of steps or processes in a visual format use this diagram to map workflows decision-making processes or operational flows decision tree decision trees illustrate choices and possible outcomes making them ideal for decision-making workflows or processes involving multiple paths entity-relationship diagram entity-relationship diagrams erds are used to model relationships between entities in a system they are widely used in database design and system architecture planning each of these diagrams serves a specific purpose and mermaid makes it easy to generate them dynamically feel free to experiment with the provided code snippets and adapt them to your needs",
-      "headings": [
-        "Flowchart",
-        "Decision Tree",
-        "Entity-Relationship Diagram"
-      ],
-      "keywords": [
-        "Flowchart",
-        "Decision Tree",
-        "Entity-Relationship Diagram",
-        "Mermaid",
-        "jsx\n<Mermaid chart=\"graph TD\nStart --> Task1\nTask1 --> Task2\nTask2 --> End\" />",
-        "## Decision Tree\n\nDecision trees illustrate choices and possible outcomes, making them ideal for decision-making workflows or processes involving multiple paths.",
-        "jsx\n<Mermaid chart=\"graph TD\n  A[Start] --> B{Is it raining?}\n  B -->|Yes| C[Take an umbrella]\n  B -->|No| D[Enjoy the weather]\n  C --> E[Go outside]\n  D --> E\" \n/>",
-        "## Entity-Relationship Diagram\n\nEntity-relationship diagrams (ERDs) are used to model relationships between entities in a system. They are widely used in database design and system architecture planning.",
-        "jsx\n<Mermaid chart=\"erDiagram\n  CUSTOMER ||--o{ ORDER : places\n  ORDER ||--|{ LINE-ITEM : contains\n  PRODUCT ||--o{ LINE-ITEM : included in\n  CUSTOMER {\n    string name\n    string email\n  }\n  ORDER {\n    int orderNumber\n    date orderDate\n  }\n  LINE-ITEM {\n    int quantity\n    float price\n  }\n  PRODUCT {\n    int productId\n    string name\n    float price\n  }\" \n/>"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/filetree",
-    "title": "Filetree",
-    "description": "This section provides an overview of file structures and their implementation using the FileTree component.",
-    "content": "This section demonstrates the structure of a file tree using the `FileTree` component. Below is an example showcasing folders and files organized hierarchically for a project setup.\n\n## How to Use\n\nIntegrate the `FileTree` component into your project to visually represent file and folder structures. This is particularly useful for documentation, tutorials, or providing users with an overview of your project's architecture.\n\n### JSX Code Example\n\nHere is how you can define the file tree structure in for use in your project:\n\n```jsx\n<FileTree>\n  <Folder name=\"src\" label=\"Source Code\">\n    <File name=\"index.tsx\" label=\"Index File\" />\n    <Folder name=\"components\" label=\"Components\">\n      <File name=\"button.tsx\" label=\"Button Component\" />\n      <File name=\"input.tsx\" label=\"Input Component\" />\n    </Folder>\n    <Folder name=\"pages\" label=\"Pages\">\n      <File name=\"home.tsx\" label=\"Home Page\" />\n      <File name=\"about.tsx\" label=\"About Page\" />\n    </Folder>\n  </Folder>\n</FileTree>\n```\n\nUse this code as a template to set up your own file tree structure and customize it as needed.\n",
-    "_searchMeta": {
-      "cleanContent": "this section demonstrates the structure of a file tree using the filetree component below is an example showcasing folders and files organized hierarchically for a project setup how to use integrate the filetree component into your project to visually represent file and folder structures this is particularly useful for documentation tutorials or providing users with an overview of your project s architecture jsx code example here is how you can define the file tree structure in for use in your project: use this code as a template to set up your own file tree structure and customize it as needed",
-      "headings": [
-        "How to Use"
-      ],
-      "keywords": [
-        "How to Use",
-        "FileTree",
-        "jsx\n<FileTree>\n  <Folder name=\"src\" label=\"Source Code\">\n    <File name=\"index.tsx\" label=\"Index File\" />\n    <Folder name=\"components\" label=\"Components\">\n      <File name=\"button.tsx\" label=\"Button Component\" />\n      <File name=\"input.tsx\" label=\"Input Component\" />\n    </Folder>\n    <Folder name=\"pages\" label=\"Pages\">\n      <File name=\"home.tsx\" label=\"Home Page\" />\n      <File name=\"about.tsx\" label=\"About Page\" />\n    </Folder>\n  </Folder>\n</FileTree>"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown",
-    "title": "Introduction",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n* \\[x] Write the press release\n* \\[ ] Update the website\n* \\[ ] Contact the media\n\n| Syntax        | Description |   Test Text |\n| :------------ | :---------: | ----------: |\n| Header        |    Title    | Here's this |\n| Paragraph     |    Text     |    And more |\n| Strikethrough |             |    ~~Text~~ |\n\n## Sample Document with Mermaid\n\nHere is a Mermaid diagram:\n\nThis diagram should render automatically without any extra imports.\n\n## Getting Started\n\nTo begin using the Documentation Template, follow these simple steps:\n\n* Start by cloning the repository to your local machine.\n\nLorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium. Optio, necessitatibus sequi. Veritatis, aspernatur? Possimus quis repellat eum vitae eveniet.\n\n## Blockquotes\n\nBlockquotes are useful for emphasizing key points or quoting external sources:\n\n> \"Documentation is a love letter that you write to your future self.\" - Damian Conway\n\nFeel free to use blockquotes to highlight important information or quotes relevant to your documentation.\n\n## Code Examples with switch\n\nHere a custom tab component from shadcn ui is used.\n\n## Conclusion\n\nThank you for choosing the Documentation Template for your project. Whether you're documenting software, APIs, or processes, we're here to support you in creating clear and effective documentation. Happy documenting!\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam x write the press release update the website contact the media syntax description test text:------------ :---------: ----------:header title here s thisparagraph text and morestrikethrough text sample document with mermaid here is a mermaid diagram: this diagram should render automatically without any extra imports getting started to begin using the documentation template follow these simple steps: start by cloning the repository to your local machine lorem ipsum dolor sit amet consectetur adipisicing elit reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium optio necessitatibus sequi veritatis aspernatur possimus quis repellat eum vitae eveniet blockquotes blockquotes are useful for emphasizing key points or quoting external sources: documentation is a love letter that you write to your future self - damian conway feel free to use blockquotes to highlight important information or quotes relevant to your documentation code examples with switch here a custom tab component from shadcn ui is used conclusion thank you for choosing the documentation template for your project whether you re documenting software apis or processes we re here to support you in creating clear and effective documentation happy documenting",
-      "headings": [
-        "Sample Document with Mermaid",
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion"
-      ],
-      "keywords": [
-        "Sample Document with Mermaid",
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/lists",
-    "title": "Lists",
-    "description": "This section provides an overview of creating and using lists in the Documents boilerplate.",
-    "content": "Learn how to create and render different types of lists in the Documents boilerplate. Examples include checklists, ordered lists, unordered lists and nested lists.\n\n## Checklist\n\n* \\[x] Write the press release\n* \\[ ] Update the website\n* \\[ ] Contact the media\n\n```jsx\n- [x] Write the press release\n- [ ] Update the website\n- [ ] Contact the media\n```\n\n## Simple List\n\n* Item 1\n* Item 2\n* Item 3\n\n```jsx\n- Item 1\n- Item 2\n- Item 3\n```\n\n## Number List\n\n1. Research\n2. Draft the content\n3. Review and edit\n4. Publish\n\n```jsx\n1. Research\n2. Draft the content\n3. Review and edit\n4. Publish\n```\n\n## Nested List\n\n* Main Category 1\n  * Sub Item 1.1\n  * Sub Item 1.2\n* Main Category 2\n  * Sub Item 2.1\n  * Sub Item 2.2\n\n```jsx\n- Main Category 1\n  - Sub Item 1.1\n  - Sub Item 1.2\n- Main Category 2\n  - Sub Item 2.1\n  - Sub Item 2.2\n```\n\nUse these examples as a foundation to create and customize lists that fit your project's needs.\n",
-    "_searchMeta": {
-      "cleanContent": "learn how to create and render different types of lists in the documents boilerplate examples include checklists ordered lists unordered lists and nested lists checklist x write the press release update the website contact the media simple list item 1 item 2 item 3 number list research draft the content review and edit publish nested list main category 1 sub item 1 1 sub item 1 2 main category 2 sub item 2 1 sub item 2 2 use these examples as a foundation to create and customize lists that fit your project s needs",
-      "headings": [
-        "Checklist",
-        "Simple List",
-        "Number List",
-        "Nested List"
-      ],
-      "keywords": [
-        "Checklist",
-        "Simple List",
-        "Number List",
-        "Nested List",
-        "jsx\n- [x] Write the press release\n- [ ] Update the website\n- [ ] Contact the media",
-        "## Simple List\n\n* Item 1\n* Item 2\n* Item 3",
-        "jsx\n- Item 1\n- Item 2\n- Item 3",
-        "## Number List\n\n1. Research\n2. Draft the content\n3. Review and edit\n4. Publish",
-        "jsx\n1. Research\n2. Draft the content\n3. Review and edit\n4. Publish",
-        "## Nested List\n\n* Main Category 1\n  * Sub Item 1.1\n  * Sub Item 1.2\n* Main Category 2\n  * Sub Item 2.1\n  * Sub Item 2.2",
-        "jsx\n- Main Category 1\n  - Sub Item 1.1\n  - Sub Item 1.2\n- Main Category 2\n  - Sub Item 2.1\n  - Sub Item 2.2"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/maths",
-    "title": "Maths",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n## Basic Algebra\n\nThe area of a circle ($$A$$) can be calculated using the radius ($$r$$) as follows:\n\n```math\nA = \\pi r^2\n```\n\n## Quadratic Formula\n\nThe quadratic formula for solving an equation of the form $$ax^2 + bx + c = 0$$ is:\n\n```math\nx = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\n```\n\n## Newton's Second Law of Motion\n\nNewton's second law of motion states that force ($$F$$) is the product of mass ($$m$$) and acceleration ($$a$$):\n\n```math\nF = ma\n```\n\n## Pythagorean Theorem\n\nThe Pythagorean theorem relates the lengths of the sides of a right triangle:\n\n```math\na^2 + b^2 = c^2\n```\n\n## Einstein's Mass-Energy Equivalence\n\nEinstein's famous equation relates energy ($$E$$), mass ($$m$$), and the speed of light ($$c$$):\n\n```math\nE = mc^2\n```\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam basic algebra the area of a circle a can be calculated using the radius r as follows: quadratic formula the quadratic formula for solving an equation of the form ax 2 bx c 0 is: newton s second law of motion newton s second law of motion states that force f is the product of mass m and acceleration a : pythagorean theorem the pythagorean theorem relates the lengths of the sides of a right triangle: einstein s mass-energy equivalence einstein s famous equation relates energy e mass m and the speed of light c :",
-      "headings": [
-        "Basic Algebra",
-        "Quadratic Formula",
-        "Newton's Second Law of Motion",
-        "Pythagorean Theorem",
-        "Einstein's Mass-Energy Equivalence"
-      ],
-      "keywords": [
-        "Basic Algebra",
-        "Quadratic Formula",
-        "Newton's Second Law of Motion",
-        "Pythagorean Theorem",
-        "Einstein's Mass-Energy Equivalence",
-        "math\nA = \\pi r^2",
-        "## Quadratic Formula\n\nThe quadratic formula for solving an equation of the form $$ax^2 + bx + c = 0$$ is:",
-        "math\nx = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
-        "## Newton's Second Law of Motion\n\nNewton's second law of motion states that force ($$F$$) is the product of mass ($$m$$) and acceleration ($$a$$):",
-        "math\nF = ma",
-        "## Pythagorean Theorem\n\nThe Pythagorean theorem relates the lengths of the sides of a right triangle:",
-        "math\na^2 + b^2 = c^2",
-        "## Einstein's Mass-Energy Equivalence\n\nEinstein's famous equation relates energy ($$E$$), mass ($$m$$), and the speed of light ($$c$$):",
-        "math\nE = mc^2"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/notes",
-    "title": "Notes",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n## Standard Note\n\n## Success Note\n\n## Warning Note\n\n## Danger Note\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam standard note success note warning note danger note",
-      "headings": [
-        "Standard Note",
-        "Success Note",
-        "Warning Note",
-        "Danger Note"
-      ],
-      "keywords": [
-        "Standard Note",
-        "Success Note",
-        "Warning Note",
-        "Danger Note"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/steps",
-    "title": "Steps",
-    "description": "This section provides an overview of Introduction.",
-    "content": "The `<Step>` and `<StepItem>` components allow you to create structured step-by-step guides in your documentation. These components are particularly useful when you want to break down a process or tutorial into easy-to-follow stages.\n\n## Steps\n\nTo create a step-by-step guide in your MDX, you can use the following structure:\n",
-    "_searchMeta": {
-      "cleanContent": "the step and stepitem components allow you to create structured step-by-step guides in your documentation these components are particularly useful when you want to break down a process or tutorial into easy-to-follow stages steps to create a step-by-step guide in your mdx you can use the following structure:",
-      "headings": [
-        "Steps"
-      ],
-      "keywords": [
-        "Steps",
-        "<Step>",
-        "<StepItem>"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/table",
-    "title": "Table",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n| Syntax        | Description |   Test Text |\n| :------------ | :---------: | ----------: |\n| Header        |    Title    | Here's this |\n| Paragraph     |    Text     |    And more |\n| Strikethrough |             |    ~~Text~~ |\n\n| Feature       | Documentation Link |                    Notes |\n| :------------ | :----------------: | -----------------------: |\n| **Feature A** |     [Docs](#)      | For more info click here |\n| **Feature B** |     [Guide](#)     |  See the full guide here |\n| **Feature C** |     [Setup](#)     |       Setup instructions |\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam syntax description test text:------------ :---------: ----------:header title here s thisparagraph text and morestrikethrough text feature documentation link notes:------------ :----------------: -----------------------:feature a docs for more info click herefeature b guide see the full guide herefeature c setup setup instructions",
-      "headings": [],
-      "keywords": [
-        "Feature A",
-        "Feature B",
-        "Feature C"
-      ]
-    }
-  },
-  {
-    "slug": "/markdown/tabs",
-    "title": "Tabs",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n## Code Examples with switch\n\nHere a custom tab component from shadcn ui is used.\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam code examples with switch here a custom tab component from shadcn ui is used",
-      "headings": [
-        "Code Examples with switch"
-      ],
-      "keywords": [
-        "Code Examples with switch"
-      ]
-    }
-  },
-  {
-    "slug": "/navigation",
-    "title": "Navigation",
-    "description": "How to build our your documents menu and navigations.",
-    "content": "",
-    "_searchMeta": {
-      "cleanContent": "",
-      "headings": [],
-      "keywords": [
-        "navigation",
-        "sidebar",
-        "menus",
-        "mdx",
-        "nextjs",
-        "documents"
-      ]
-    }
-  },
-  {
-    "slug": "/random",
-    "title": "Introduction",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n* \\[x] Write the press release\n* \\[ ] Update the website\n* \\[ ] Contact the media\n\n| Syntax        | Description |   Test Text |\n| :------------ | :---------: | ----------: |\n| Header        |    Title    | Here's this |\n| Paragraph     |    Text     |    And more |\n| Strikethrough |             |    ~~Text~~ |\n\n## Getting Started\n\nTo begin using the Documentation Template, follow these simple steps:\n\n* Start by cloning the repository to your local machine.\n\nLorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium. Optio, necessitatibus sequi. Veritatis, aspernatur? Possimus quis repellat eum vitae eveniet.\n\n## Blockquotes\n\nBlockquotes are useful for emphasizing key points or quoting external sources:\n\n> \"Documentation is a love letter that you write to your future self.\" - Damian Conway\n\nFeel free to use blockquotes to highlight important information or quotes relevant to your documentation.\n\n## Code Examples with switch\n\nHere a custom tab component from shadcn ui is used.\n\n## Conclusion\n\nAdding some random stuff to change the code\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam x write the press release update the website contact the media syntax description test text:------------ :---------: ----------:header title here s thisparagraph text and morestrikethrough text getting started to begin using the documentation template follow these simple steps: start by cloning the repository to your local machine lorem ipsum dolor sit amet consectetur adipisicing elit reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium optio necessitatibus sequi veritatis aspernatur possimus quis repellat eum vitae eveniet blockquotes blockquotes are useful for emphasizing key points or quoting external sources: documentation is a love letter that you write to your future self - damian conway feel free to use blockquotes to highlight important information or quotes relevant to your documentation code examples with switch here a custom tab component from shadcn ui is used conclusion adding some random stuff to change the code",
-      "headings": [
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion"
-      ],
-      "keywords": [
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion"
-      ]
-    }
-  },
-  {
-    "slug": "/structure/deep/deeper/even-deeper",
-    "title": "Introduction",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n* \\[x] Write the press release\n* \\[ ] Update the website\n* \\[ ] Contact the media\n\n| Syntax        | Description |   Test Text |\n| :------------ | :---------: | ----------: |\n| Header        |    Title    | Here's this |\n| Paragraph     |    Text     |    And more |\n| Strikethrough |             |    ~~Text~~ |\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam x write the press release update the website contact the media syntax description test text:------------ :---------: ----------:header title here s thisparagraph text and morestrikethrough text",
-      "headings": [],
-      "keywords": []
-    }
-  },
-  {
-    "slug": "/structure/deep/deeper",
-    "title": "Introduction",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n* \\[x] Write the press release\n* \\[ ] Update the website\n* \\[ ] Contact the media\n\n| Syntax        | Description |   Test Text |\n| :------------ | :---------: | ----------: |\n| Header        |    Title    | Here's this |\n| Paragraph     |    Text     |    And more |\n| Strikethrough |             |    ~~Text~~ |\n\n## Getting Started\n\nTo begin using the Documentation Template, follow these simple steps:\n\n* Start by cloning the repository to your local machine.\n\nLorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium. Optio, necessitatibus sequi. Veritatis, aspernatur? Possimus quis repellat eum vitae eveniet.\n\n## Blockquotes\n\nBlockquotes are useful for emphasizing key points or quoting external sources:\n\n> \"Documentation is a love letter that you write to your future self.\" - Damian Conway\n\nFeel free to use blockquotes to highlight important information or quotes relevant to your documentation.\n\n## Code Examples with switch\n\nHere a custom tab component from shadcn ui is used.\n\n## Conclusion\n\nThank you for choosing the Documentation Template for your project. Whether you're documenting software, APIs, or processes, we're here to support you in creating clear and effective documentation. Happy documenting!\n\n## Tabs Example\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam x write the press release update the website contact the media syntax description test text:------------ :---------: ----------:header title here s thisparagraph text and morestrikethrough text getting started to begin using the documentation template follow these simple steps: start by cloning the repository to your local machine lorem ipsum dolor sit amet consectetur adipisicing elit reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium optio necessitatibus sequi veritatis aspernatur possimus quis repellat eum vitae eveniet blockquotes blockquotes are useful for emphasizing key points or quoting external sources: documentation is a love letter that you write to your future self - damian conway feel free to use blockquotes to highlight important information or quotes relevant to your documentation code examples with switch here a custom tab component from shadcn ui is used conclusion thank you for choosing the documentation template for your project whether you re documenting software apis or processes we re here to support you in creating clear and effective documentation happy documenting tabs example",
-      "headings": [
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion",
-        "Tabs Example"
-      ],
-      "keywords": [
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion",
-        "Tabs Example"
-      ]
-    }
-  },
-  {
-    "slug": "/structure/deep",
-    "title": "Introduction",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n* \\[x] Write the press release\n* \\[ ] Update the website\n* \\[ ] Contact the media\n\n| Syntax        | Description |   Test Text |\r\n| :------------ | :---------: | ----------: |\r\n| Header        |    Title    | Here's this |\r\n| Paragraph     |    Text     |    And more |\r\n| Strikethrough |             |    ~~Text~~ |\n\n## Getting Started\n\nTo begin using the Documentation Template, follow these simple steps:\n\n* Start by cloning the repository to your local machine.\n\nLorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium. Optio, necessitatibus sequi. Veritatis, aspernatur? Possimus quis repellat eum vitae eveniet.\n\n## Blockquotes\n\nBlockquotes are useful for emphasizing key points or quoting external sources:\n\n> \"Documentation is a love letter that you write to your future self.\" - Damian Conway\n\nFeel free to use blockquotes to highlight important information or quotes relevant to your documentation.\n\n## Code Examples with switch\n\nHere a custom tab component from shadcn ui is used.\n\n## Conclusion\n\nThank you for choosing the Documentation Template for your project. Whether you're documenting software, APIs, or processes, we're here to support you in creating clear and effective documentation. Happy documenting!\n\n## Tabs Example\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam x write the press release update the website contact the media syntax description test text :------------ :---------: ----------: header title here s this paragraph text and more strikethrough text getting started to begin using the documentation template follow these simple steps: start by cloning the repository to your local machine lorem ipsum dolor sit amet consectetur adipisicing elit reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium optio necessitatibus sequi veritatis aspernatur possimus quis repellat eum vitae eveniet blockquotes blockquotes are useful for emphasizing key points or quoting external sources: documentation is a love letter that you write to your future self - damian conway feel free to use blockquotes to highlight important information or quotes relevant to your documentation code examples with switch here a custom tab component from shadcn ui is used conclusion thank you for choosing the documentation template for your project whether you re documenting software apis or processes we re here to support you in creating clear and effective documentation happy documenting tabs example",
-      "headings": [
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion",
-        "Tabs Example"
-      ],
-      "keywords": [
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion",
-        "Tabs Example"
-      ]
-    }
-  },
-  {
-    "slug": "/structure",
-    "title": "Structure",
-    "description": "This section provides an overview of Introduction.",
-    "content": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime, molestiae, facilis aperiam et, error illum vel ullam? Quis architecto dolore ullam\n\n* \\[x] Write the press release\n* \\[ ] Update the website\n* \\[ ] Contact the media\n\n| Syntax        | Description |   Test Text |\n| :------------ | :---------: | ----------: |\n| Header        |    Title    | Here's this |\n| Paragraph     |    Text     |    And more |\n| Strikethrough |             |    ~~Text~~ |\n\n## Getting Started\n\nTo begin using the Documentation Template, follow these simple steps:\n\n* Start by cloning the repository to your local machine.\n\nLorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium. Optio, necessitatibus sequi. Veritatis, aspernatur? Possimus quis repellat eum vitae eveniet.\n\n## Blockquotes\n\nBlockquotes are useful for emphasizing key points or quoting external sources:\n\n> \"Documentation is a love letter that you write to your future self.\" - Damian Conway\n\nFeel free to use blockquotes to highlight important information or quotes relevant to your documentation.\n\n## Code Examples with switch\n\nHere a custom tab component from shadcn ui is used.\n\n## Conclusion\n\nThank you for choosing the Documentation Template for your project. Whether you're documenting software, APIs, or processes, we're here to support you in creating clear and effective documentation. Happy documenting!\n",
-    "_searchMeta": {
-      "cleanContent": "lorem ipsum dolor sit amet consectetur adipisicing elit numquam iste dolorum tempore consectetur explicabo tempora provident quia maxime molestiae facilis aperiam et error illum vel ullam quis architecto dolore ullam x write the press release update the website contact the media syntax description test text:------------ :---------: ----------:header title here s thisparagraph text and morestrikethrough text getting started to begin using the documentation template follow these simple steps: start by cloning the repository to your local machine lorem ipsum dolor sit amet consectetur adipisicing elit reprehenderit quae iure nulla deserunt dolore quam pariatur minus sapiente accusantium optio necessitatibus sequi veritatis aspernatur possimus quis repellat eum vitae eveniet blockquotes blockquotes are useful for emphasizing key points or quoting external sources: documentation is a love letter that you write to your future self - damian conway feel free to use blockquotes to highlight important information or quotes relevant to your documentation code examples with switch here a custom tab component from shadcn ui is used conclusion thank you for choosing the documentation template for your project whether you re documenting software apis or processes we re here to support you in creating clear and effective documentation happy documenting",
-      "headings": [
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion"
-      ],
-      "keywords": [
-        "Getting Started",
-        "Blockquotes",
-        "Code Examples with switch",
-        "Conclusion"
+        "serviços",
+        "funcionalidades",
+        "automações",
+        "backoffice",
+        "certidões",
+        "quadraimob",
+        "Visão geral",
+        "Serviços disponíveis",
+        "Emissão de certidões para corretores",
+        "Emissão de certidões para pessoas físicas",
+        "Emissão de certidões para pessoas jurídicas",
+        "Backoffice de Certidões",
+        "Quadraimob ReVenda",
+        "CRECI-DF",
+        "TJDFT",
+        "TRT10",
+        "Importante",
+        "Emitir Certidões Corretor",
+        "Emitir Certidões CPF",
+        "Atenção"
       ]
     }
   }
